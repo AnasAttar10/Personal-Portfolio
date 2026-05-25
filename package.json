@@ -1,0 +1,26 @@
+{
+  "name": "portfolio-project",
+  "description": "A personal portfolio project built for the Udacity Frontend Nanodegree",
+  "version": "1.0.0",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html --dist-dir dist --no-source-maps",
+    "test": "mocha test/**/*.test.js",
+    "lint": "eslint .",
+    "gulp": "gulp",
+    "format": "prettier --write ."
+  },
+  "devDependencies": {
+    "chai": "^5.1.2",
+    "cypress": "^13.17.0",
+    "eslint": "^9.28.0",
+    "gulp": "^5.0.0",
+    "gulp-cli": "^3.0.0",
+    "gulp-shell": "^0.8.0",
+    "mocha": "^10.8.2",
+    "parcel": "^2.15.0",
+    "prettier": "^3.5.3"
+  }
+}
